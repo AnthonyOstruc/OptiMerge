@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d37dbdc1f36194715a57621b5de32348, type: 3}
+  m_Name: TileData_08_Android
+  m_EditorClassIdentifier: Assembly-CSharp::TileData
+  level: 8
+  displayName: Android
+  bodyColor: {r: 1, g: 0.13333334, b: 0.26666668, a: 1}
+  glowColor: {r: 1, g: 0.26666668, b: 0.4, a: 1}
+  glowIntensity: 1.4
+  bodyScale: 0.7
+  glowScale: 1.13
+  sprite: {fileID: 21300000, guid: ad96e13649c1400e9711914d0290babd, type: 3}
+  spriteFillFactor: 0.791
+  isGenerator: 0
+  maxCharges: 5
+  rechargeSeconds: 6
+  outputLevel: 1

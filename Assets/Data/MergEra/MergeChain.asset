@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a95c56935269e44348fdfc4b08fbfd22, type: 3}
+  m_Name: MergeChain
+  m_EditorClassIdentifier: Assembly-CSharp::MergEra.MergeChain
+  levels:
+  - {fileID: 11400000, guid: f902bca3124ed4048977977d9833f54d, type: 2}
+  - {fileID: 11400000, guid: 7977964d2fb2b486fab8beb823cce165, type: 2}
+  - {fileID: 11400000, guid: 5beb24a2e92784747837792ea49988fc, type: 2}
+  - {fileID: 11400000, guid: cf71ed097107f415da880858c79bafce, type: 2}
+  - {fileID: 11400000, guid: 82cf15832c5494f69b1f6f4f9c13d8c7, type: 2}
+  - {fileID: 11400000, guid: 7a1f38f225b5346c2ad72e62afc966de, type: 2}
+  - {fileID: 11400000, guid: b499fb89406fa46c7b155cc5f0eaed6b, type: 2}
+  - {fileID: 11400000, guid: 8ccab11fec77b49dfb04730ea1e21139, type: 2}
+  - {fileID: 11400000, guid: a438e869303b54817a32e5e929780f33, type: 2}
+  - {fileID: 11400000, guid: 6519fa455f26e4c99820425c0c5068e8, type: 2}
+  - {fileID: 11400000, guid: 202dd01aa6daa492cb68bdb892ecaae7, type: 2}
+  - {fileID: 11400000, guid: fd867057cf9b8485cb3a734ae3c3fdcd, type: 2}
+  - {fileID: 11400000, guid: 44ecbdce9aa104494a0ea1a6c0e48aaf, type: 2}
+  - {fileID: 11400000, guid: e65ccafba9eb646df97197f90760aec7, type: 2}
+  - {fileID: 11400000, guid: ff2d0998cdb434b29b4d2937353961cf, type: 2}
+  - {fileID: 11400000, guid: 4f39a3ed2858242f992e8622563257ff, type: 2}
+  - {fileID: 11400000, guid: 4573e1b03118e457dba4a20897ef7fe7, type: 2}
+  - {fileID: 11400000, guid: 4f6ab5aa7895d4b44b4eb5f2e340fea1, type: 2}
+  - {fileID: 11400000, guid: 0f4e588fa7d18448c99978a07853bdbe, type: 2}
+  - {fileID: 11400000, guid: 3ad4cec357ab740bcb5650e1ce826ff4, type: 2}
+  - {fileID: 11400000, guid: 01b8b9805d2e046a2a8a54cdc9b11abd, type: 2}
+  - {fileID: 11400000, guid: d658c315a587c485aac46fa47dec561f, type: 2}
+  - {fileID: 11400000, guid: ba390124f7eed4a98a3ac6c997d83a05, type: 2}
+  - {fileID: 11400000, guid: 88da1a10004dc480195ba3513ff5f48d, type: 2}
+  - {fileID: 11400000, guid: bafda7ce03bcc4497914820ff173759d, type: 2}
+  - {fileID: 11400000, guid: fddc03d516802438db400094b357202b, type: 2}
+  - {fileID: 11400000, guid: a3f36be9a1bd649e48c6c44b6bc06c9a, type: 2}
+  - {fileID: 11400000, guid: 32ca7f127e88746b9ba552b0ff3b6e45, type: 2}
+  - {fileID: 11400000, guid: 5873f149d6a3a46c386c80bc448f4566, type: 2}
+  - {fileID: 11400000, guid: 786b730bfce3f429ab112724825b32dd, type: 2}
+  - {fileID: 11400000, guid: d35c6b756138d44d3aa8f0e9dfd03c52, type: 2}
+  - {fileID: 11400000, guid: 37315381ccbb4450784ad10024a9505a, type: 2}
+  - {fileID: 11400000, guid: 292fbc5f0cf7c467d81c5de7645c1fd2, type: 2}
+  maxSpawnLevel: 3

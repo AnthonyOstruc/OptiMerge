@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5622882d7275b493b95e9c25336948ba, type: 3}
+  m_Name: MergeObject_21_IceDragon
+  m_EditorClassIdentifier: Assembly-CSharp::MergEra.MergeObjectData
+  level: 21
+  displayName: Ice Dragon
+  era: 2
+  radius: 0.88
+  mass: 4.125
+  bodyColor: {r: 1, g: 1, b: 1, a: 1}
+  sprite: {fileID: 21300000, guid: 57eda698a7df0474c926db12ff1fb8b6, type: 3}
+  spriteFillFactor: 0.75
+  xpReward: 100

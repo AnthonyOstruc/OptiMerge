@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5622882d7275b493b95e9c25336948ba, type: 3}
+  m_Name: MergeObject_16_FrostEgg
+  m_EditorClassIdentifier: Assembly-CSharp::MergEra.MergeObjectData
+  level: 16
+  displayName: Frost Egg
+  era: 2
+  radius: 0.4
+  mass: 3.34375
+  bodyColor: {r: 1, g: 1, b: 1, a: 1}
+  sprite: {fileID: 21300000, guid: 4c084e5f7d7fb4f17a979378b7a9228e, type: 3}
+  spriteFillFactor: 0.640625
+  xpReward: 50
